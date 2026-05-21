@@ -1,0 +1,7 @@
+{
+  "name": "azh-profile",
+  "description": "[azh] user profile plugin. Provides skills and agents aligned with local-first, terminal-centric, agentic workflows.",
+  "author": {
+    "name": "azh"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "azh-profile",
+  "description": "[azh] user profile plugin for Claude Code. Provides skills and agents for local-first, terminal-centric, agentic workflows.",
+  "owner": {
+    "name": "azh"
+  },
+  "plugins": [
+    {
+      "name": "azh-profile",
+      "description": "Skills and agents aligned with [azh] preferences: Angular standalone, .NET BackgroundServices, RabbitMQ state-machines, Mastra pipelines, folder-centric docs.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
